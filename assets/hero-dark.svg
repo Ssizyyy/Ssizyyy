@@ -12,7 +12,7 @@
 <rect x="40" y="69" width="112" height="112" rx="28" fill="#161b22"/>
 <rect x="40.5" y="69.5" width="111" height="111" rx="28" fill="url(#tile)" stroke="#f5a524" stroke-opacity=".45"/>
 <g transform="translate(66 99)"><svg width="60" height="60" viewBox="0 0 64 64" fill="none"><path d="M44 18c-3-4-8-6-13-6-8 0-13 4-13 10 0 14 28 6 28 21 0 6-6 11-15 11-6 0-12-2-16-7" stroke="url(#g)" stroke-width="6" stroke-linecap="round"/></svg></g></g>
-<text x="184" y="103" font-size="52" font-weight="700" letter-spacing="-1.5" fill="#e6edf3">Hossein Salehi</text>
+<text x="184" y="103" font-size="52" font-weight="700" letter-spacing="-1.5" fill="#e6edf3">Hossein</text>
 <text class="m" x="186" y="130" font-size="15" fill="#9198a1">@Ssizy</text>
 <text x="185" y="164" font-size="18" fill="#e6edf3">I turn rough ideas into shipped products:</text>
 <text x="185" y="187" font-size="18" fill="#e6edf3">sites, desktop tools and everything between.</text>
