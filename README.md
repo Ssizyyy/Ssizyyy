@@ -1,4 +1,4 @@
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" alt="Hossein Salehi, @Ssizy. I turn rough ideas into shipped products: sites, desktop tools and everything between. Open for freelance work, UTC+3:30." width="100%"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" alt="Hossein, @Ssizy. I turn rough ideas into shipped products: sites, desktop tools and everything between. Open for freelance work, UTC+3:30." width="100%"></picture></p>
 
 <p>
 <a href="https://t.me/ssizy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-telegram-dark.svg"><img src="assets/btn-telegram-light.svg" alt="Message on Telegram" width="22.84%"></picture></a>
@@ -27,4 +27,4 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/building-dark.svg"><img src="assets/building-light.svg" alt="Recently active repositories, refreshed automatically." width="100%"></picture>
 
-<p align="center"><sub>© Hossein Salehi · built with SVG, no widgets</sub></p>
+<p align="center"><sub>© Hossein · built with SVG, no widgets</sub></p>
